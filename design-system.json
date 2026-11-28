@@ -1,0 +1,25 @@
+{
+ "v": 3,
+ "layout": "files",
+ "createdOnFiles": {
+  "v": 1,
+  "at": "2026-11-14T08:34:51Z"
+ },
+ "title": "Uitleg & Oefen",
+ "namespace": "UitlegOefen",
+ "libraries": [],
+ "sections": {},
+ "groups": [],
+ "assetGroups": {},
+ "blobs": {},
+ "docs": {
+  "readme": "project/README.md",
+  "sections": []
+ },
+ "lastChange": {
+  "by": "Claude",
+  "at": "2026-11-28T13:06:00Z",
+  "via": "claude.ai",
+  "note": "Aanbevelingen uit Vierkant vol vierkanten en recente apps: kop, volgorde in kaart, markeren, uitsneden, 3D, bronnen, echt of abstract"
+ }
+}
