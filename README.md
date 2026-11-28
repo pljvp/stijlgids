@@ -103,6 +103,7 @@ Nederlands minimalisme: weinig, rustig en zonder standaard-LLM-uiterlijk.
 - Belicht met drie lichten: een hemellicht, een hoofdlicht van schuin boven en zwak licht van onder (ongeveer 0,45). Zonder licht van onder worden onderkanten zwart.
 - Vrije camerabediening (draaien, zoomen, schuiven). Bij Stap +1 en Vorige beweegt de camera zelf naar de volgende stand, vanaf waar de lezer op dat moment kijkt.
 - Bereken near en far bij elke frame uit de afstand tot het doel, anders verdwijnen kleine details bij inzoomen.
+- Zoom geleidelijk: hoe ver je zoomt hangt af van hoe ver je scrolt (`deltaY`, met `deltaMode` omgerekend naar pixels), niet een vaste stap per scroll-signaal. Een trackpad stuurt per veeg tientallen signalen; met de standaard zoom van three.js schiet je dan meteen helemaal in of uit. Richtwaarde: een klein trackpad-tikje zoomt een paar procent, een klik van het muiswiel ongeveer 15%. Knijpen op een telefoon houdt zijn eigen zoom. De pagina scrolt niet mee zolang je in een model zoomt (`preventDefault` op `wheel`, `passive: false`).
 - Een kleine kubus zonder nummer krijgt dezelfde `mark` als in 2D. Een label op een object blijft even groot, hoe ver je ook uitzoomt.
 
 ## Uitleg die werkt
@@ -335,5 +336,6 @@ Alleen voor onderwerpen met een herkenbaar echt voorwerp (stoep, kanonskogels, k
 - Tik elke stapdemo door, in beide talen: blijven de knoppen op dezelfde plek? Meet het.
 - Doorloop elke stapdemo tot de laatste stap: staat de markering er nog en zegt de slotregel waar het laatste stuk ligt?
 - Test beide weergaven (echt en wiskundig) in licht én donker.
+- Zoom elk 3D-model op een echte laptop met trackpad én muiswiel: gaat het geleidelijk, en scrolt de pagina niet mee?
 - Is het beeld bovenaan een uitsnede? Dan zijn er geen afgesneden vormen en wordt er niets verklapt.
 - Klik elke bronlink aan.
